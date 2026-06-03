@@ -1,4 +1,15 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+This is App Factory, a Next.js application for running Hermes-orchestrated AI agents.
+
+## Gemma Provider
+
+The app uses Google Gemma through the Gemini API. Create `.env.local` from `.env.example` and set:
+
+```bash
+GEMINI_API_KEY=your_google_ai_studio_key
+GEMMA_MODEL=gemma-4-31b-it
+```
+
+Without a key, `/api/hermes` refuses to fabricate outputs and returns a configuration error.
 
 ## Getting Started
 
